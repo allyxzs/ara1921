@@ -1,0 +1,48 @@
+{
+  "guests": 6,
+  "occasion": "appetizer",
+  "cheeses": [
+    {
+      "name": "Brie",
+      "texture": "soft",
+      "milk": "cow",
+      "intensity": 2,
+      "price_per_100g": 9.5
+    },
+    {
+      "name": "Manchego",
+      "texture": "hard",
+      "milk": "sheep",
+      "intensity": 3,
+      "price_per_100g": 11.0
+    },
+    {
+      "name": "Gorgonzola",
+      "texture": "blue",
+      "milk": "cow",
+      "intensity": 5,
+      "price_per_100g": 10.0
+    },
+    {
+      "name": "Goat log",
+      "texture": "fresh",
+      "milk": "goat",
+      "intensity": 2,
+      "price_per_100g": 8.0
+    },
+    {
+      "name": "Comté",
+      "texture": "semi",
+      "milk": "cow",
+      "intensity": 3,
+      "price_per_100g": 12.5
+    }
+  ],
+  "accompaniments": [
+    "honey",
+    "quince paste",
+    "walnuts",
+    "grapes",
+    "sourdough"
+  ]
+}
